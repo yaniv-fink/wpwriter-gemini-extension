@@ -1,0 +1,15 @@
+{
+  "name": "wpwriter",
+  "version": "1.0.0",
+  "description": "Manage WordPress from Gemini - create, edit, optimize, and publish content, generate images, manage SEO, media, menus, plugins, and autoblogging on your own sites.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "wpwriter": {
+      "httpUrl": "https://mcp.wpwriter.com/mcp",
+      "oauth": {
+        "enabled": true
+      },
+      "timeout": 120000
+    }
+  }
+}
