@@ -11,7 +11,9 @@ WPWriter connects this Gemini session to the user's own WordPress site(s) so you
 ## Core content workflow
 
 - **New post:** call **`create_post`** to create the draft, then **`generate_content`** to fill it. `create_post` alone makes an empty draft - always follow with `generate_content` (or `improve_content`) so the user gets real content, not a blank post.
-- **Generation is asynchronous.** `generate_content`, `improve_content`, and the image tools return a **`job_id`** quickly. Poll **`get_job_status`** until it completes - this can take 1-3 minutes. Do **not** tell the user the content is "done" until the job reports complete; while it runs, say it "is being generated" and that they can watch it fill in on the WordPress edit screen.
+- **Generation is asynchronous.** `generate_content`, `improve_content`, and the image tools return a **`job_id`** quickly. The full job (text + images) typically takes ~3-4 minutes.
+  - **Polling etiquette (important):** After the job starts, tell the user **once**, in plain language: roughly how long it takes, that it auto-saves to WordPress as a draft, and that they can just wait or ask *"is it ready?"* any time. Then poll `get_job_status` at a calm cadence (about every 30 seconds). Only send a short update when the percentage **meaningfully changes** (e.g. crossing 25/50/75%) - do **not** re-narrate after every single check, and do **not** fire many identical `get_job_status` calls back-to-back. Rapid repetitive polling can trip Gemini CLI's loop-detector and confuse the user with a "potential loop detected" prompt.
+  - Do **not** tell the user the content is "done" until the job status is `completed`. Until then, say it "is being generated," not "generated."
 - **Edit existing content:** `get_post_content` to read, then `improve_content` (AI rewrite), `replace_post_content` (full replace), or `patch_post_content` (targeted edit).
 - **Publish / schedule:** `publish_post` or `schedule_post`. Confirm with the user before publishing.
 
