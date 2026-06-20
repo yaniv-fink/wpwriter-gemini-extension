@@ -46,7 +46,38 @@ Generate a `wpw_...` key in your WPWriter dashboard, then replace the `mcpServer
 
 ## What you can do
 
-Create and edit posts and pages, generate full articles and images, set featured images, manage the media library, manage categories/tags/menus, edit SEO metadata, run autoblogging queues, manage comments, and work with WooCommerce products - across all the WordPress sites connected to your WPWriter account.
+WPWriter exposes **~160 tools** across your connected WordPress sites. Unlike a basic REST-API wrapper, it's AI-native: it writes complete articles, generates and places images, and scores your SEO - not just create/list posts.
+
+**Content creation & editing**
+- Generate complete, formatted articles to a target word count (headings, tables, FAQs, call-to-action blocks - clean HTML)
+- Improve or rewrite existing posts; targeted edits or full content replace
+- Create and manage posts and pages; save as draft, schedule, or publish
+
+**AI image generation**
+- Generate featured images and in-body images with AI, auto-embedded in the post
+- Set the featured image; swap or replace images in existing content
+
+**SEO**
+- Per-post SEO scores and a site-wide SEO overview
+- Generate meta descriptions; edit SEO titles and metadata
+- Suggest internal links and find broken links; rankings & Search Console insights
+
+**Automation & autoblogging**
+- Topic queues with scheduled, automatic generation and publishing
+- Editorial calendar and run history
+
+**Media library**
+- Browse, upload, and audit media; bulk-generate alt text and titles
+
+**Site management**
+- Categories, tags, menus, homepage and blog page
+- Plugins, themes, settings, custom CSS, and site identity (logo, icon)
+- Comments moderation, and WooCommerce products & categories
+
+**Multi-site**
+- Manage every WordPress site connected to your WPWriter account from one place
+
+All in natural language - just ask.
 
 ## Links
 
